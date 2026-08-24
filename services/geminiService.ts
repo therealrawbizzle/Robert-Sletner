@@ -4,7 +4,7 @@
 */
 
 import { GoogleGenAI, Chat, GenerateContentResponse } from "@google/genai";
-import { TRACKS, ARTIST_BIO } from "../data/albumData";
+import { ARTIST_BIO } from "../data/albumData";
 
 const API_KEY = process.env.API_KEY || '';
 
