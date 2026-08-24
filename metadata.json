@@ -1,0 +1,8 @@
+{
+  "name": "Raw B",
+  "description": "LUNATIC - The long awaited new album from Raw B. Music showcase, art gallery, and official booking portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
